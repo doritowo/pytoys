@@ -3,8 +3,8 @@ from spotipy.oauth2 import SpotifyClientCredentials
 
 # authenticate with your app credentials
 sp = spotipy.Spotify(auth_manager=SpotifyClientCredentials(
-    client_id="20194a75df1041a3b6fba68db258a4eb",
-    client_secret="486578a6737347d7a9f9459f7b04acba"
+    client_id="YOUR CLIENT ID",
+    client_secret="(YOUR CLIENT SECRET"
 ))
 
 # search for an artist
